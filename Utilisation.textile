@@ -1,13 +1,17 @@
+h1. Un nouveau bloc Gutenberg
+
 <table border=0>
     <tr border=0>
         <td width=30%>!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png(Un nouveau block SECTION)!</td>
         <td width=50%>
             Une fois le plugin installé et activé, vous trouverez un nouveau bloc Gutenberg dans l'éditeur de pages/posts.<br>
-            Le bloc *section* est disponible dans la catégorie _layout_ et la nouvelle catégorie _iZed_.
+            Le bloc *section* est disponible dans la catégorie _design_ et la nouvelle catégorie _iZed_.
         </td>
         <td width=20%></td>
     </tr>
 </table>
+
+h2. Bloc SECTION
 
 <table>
     <tr>
@@ -30,6 +34,8 @@ bq. Une pré-sélection de layout à appliquer aux colonnes
         <td width=20%></td>
     </tr>
 </table>
+
+h2. Bloc COLONNE
 
 <table>
     <tr>
