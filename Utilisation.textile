@@ -2,6 +2,8 @@ Une fois le plugin installé et activé, vous trouverez un nouveau block Gutenbe
 
 ![Un nouveau block gutenberg](https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png "Un nouveau block SECTION")
 
+!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png(Un nouveau block SECTION)!
+
 <table>
     <tr>
         <td>![Un nouveau block gutenberg](https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png "Un nouveau block SECTION")</td>
