@@ -5,6 +5,7 @@ Une fois le plugin installé et activé, vous trouverez un nouveau block Gutenbe
 |
 |
 . une deuxième
+|
 
 <table>
     <tr>
