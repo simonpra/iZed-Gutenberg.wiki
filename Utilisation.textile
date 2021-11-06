@@ -2,20 +2,19 @@ Une fois le plugin installé et activé, vous trouverez un nouveau block Gutenbe
 
 <table>
     <tr>
-        <td width=25%></td>
-        <td width=20%>!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png(Un nouveau block SECTION)!</td>
-        <td width=30%>
+        <td width=30%>!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png(Un nouveau block SECTION)!</td>
+        <td width=50%>
             Une fois le plugin installé et activé, vous trouverez un nouveau bloc Gutenberg dans l'éditeur de pages/posts.<br>
             Le bloc *section* est disponible dans la catégorie _layout_ et la nouvelle catégorie _iZed_.
         </td>
-        <td width=25%></td>
+        <td width=20%></td>
     </tr>
 </table>
 
 <table>
     <tr>
-        <td width=20%>!https://github.com/simonpra/iZed-Gutenberg/blob/master/docs/imgs/section_options-row.png!</td>
-        <td width=30%>
+        <td width=30%>!https://github.com/simonpra/iZed-Gutenberg/blob/master/docs/imgs/section_options-row.png!</td>
+        <td width=50%>
 Le bloc parent "section" contient différentes options de mise en page et d'attributs.<br>
 
 h4. Type d'élément
@@ -30,8 +29,14 @@ h4. Layout
 
 bq. Une pré-sélection de layout à appliquer aux colonnes
         </td>
-        <td width=20%>!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_options-enfants.png!</td>
-        <td width=30%>
+        <td width=20%></td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <td width=30%>!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_options-enfants.png!</td>
+        <td width=50%>
 Les blocks enfants "Colonne" possèdent des propriétés de tailles "responsive" à la manière de Bootstrap.
 
 h4. Column Size
@@ -48,5 +53,6 @@ h4. Toutes les tailles
 
 bq. Affiche toutes les tailles disponibles relatives aux breakpoints de Bootstrap.
         </td>
+        <td width=20%></td>
     </tr>
 </table>
