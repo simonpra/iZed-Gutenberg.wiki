@@ -2,7 +2,9 @@ Une fois le plugin installé et activé, vous trouverez un nouveau block Gutenbe
 
 <table>
     <tr>
-        <td width=30%>!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png(Un nouveau block SECTION)!</td>
-        <td width=70%>Une fois le plugin installé et activé, vous trouverez un nouveau block Gutenberg dans l'éditeur de pages/posts.</td>
+        <td width=20%>!https://github.com/simonpra/iZed-Gutenberg/raw/master/docs/imgs/section_new-block.png(Un nouveau block SECTION)!</td>
+        <td width=30%>Une fois le plugin installé et activé, vous trouverez un nouveau block Gutenberg dans l'éditeur de pages/posts.</td>
+        <td width=20%>!https://github.com/simonpra/iZed-Gutenberg/blob/master/docs/imgs/section_options-row.png(Un nouveau block SECTION)!</td>
+        <td width=30%>Le block parent "section" contient différentes options de mise en page et d'attributs.</td>
     </tr>
 </table>
